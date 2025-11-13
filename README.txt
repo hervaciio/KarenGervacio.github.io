@@ -4,7 +4,7 @@ This is my personal portfolio website, designed to showcase my projects, skills,
 It’s built using the Massively template by HTML5 UP, which I customized to reflect my personal branding, career highlights, and analytics work.
 
 🌐 Live Website
-🔗 https://karengervacio-portfolio.netlify.app
+🔗 hervaciio.github.io/KarenGervacio.github.io/
 
 
 
@@ -69,3 +69,4 @@ Karen Gervacio
 www.linkedin.com/in/gervaciokm
 
 📊 Passionate about transforming data into insights and creating impactful reports.
+

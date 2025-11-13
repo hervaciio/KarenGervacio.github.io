@@ -1,32 +1,71 @@
-Massively by HTML5 UP
-html5up.net | @ajlkn
-Free for personal and commercial use under the CCA 3.0 license (html5up.net/license)
+Karen Gervacio | Portfolio Website
+
+This is my personal portfolio website, designed to showcase my projects, skills, and experience as a Data Analyst and Reporting Analyst.
+It’s built using the Massively template by HTML5 UP, which I customized to reflect my personal branding, career highlights, and analytics work.
+
+🌐 Live Website
+🔗 https://karengervacio-portfolio.netlify.app
 
 
-This is Massively, a text-heavy, article-oriented design built around a huge background
-image (with a new parallax implementation I'm testing) and scroll effects (powered by
-Scrollex). A *slight* departure from all the one-pagers I've been doing lately, but one
-that fulfills a few user requests and makes use of some new techniques I've been wanting
-to try out. Enjoy it :)
 
-Demo images* courtesy of Unsplash, a radtastic collection of CC0 (public domain) images
-you can use for pretty much whatever.
+🧠 About This Portfolio
 
-(* = not included)
+The goal of this website is to:
 
-AJ
-aj@lkn.io | @ajlkn
+Present my data analytics projects with interactive visuals and insights
+
+Highlight my technical skills in Python, SQL, Power BI, and data storytelling
+
+Provide recruiters and collaborators a quick way to learn more about me
+
+The site is fully responsive and optimized for both desktop and mobile devices.
 
 
-Credits:
 
-	Demo Images:
-		Unsplash (unsplash.com)
+🛠️ Built With
 
-	Icons:
-		Font Awesome (fontawesome.io)
+HTML5, CSS3, JavaScript
 
-	Other:
-		jQuery (jquery.com)
-		Scrollex (github.com/ajlkn/jquery.scrollex)
-		Responsive Tools (github.com/ajlkn/responsive-tools)
+Massively Template by HTML5 UP
+
+jQuery and Scrollex for smooth scroll animations
+
+Font Awesome icons
+
+
+
+💡 Features
+
+Clean, professional single-page layout
+
+Smooth scrolling and parallax background effects
+
+Easy navigation to projects, contact form, and profile details
+
+Integrated contact form for direct messages
+
+
+
+📸 Credits
+
+Design Template: Massively by HTML5 UP
+
+Demo Images: Unsplash
+
+Icons: Font Awesome
+
+Scripts: jQuery
+, Scrollex
+, Responsive Tools
+
+
+
+👩‍💻 Author
+
+Karen Gervacio
+📧 [gervaciokaren5@example.com]
+
+💼 LinkedIn Profile
+www.linkedin.com/in/gervaciokm
+
+📊 Passionate about transforming data into insights and creating impactful reports.
